@@ -1,0 +1,1 @@
+Ice Cream Sales & Temperature (R) – Built a linear regression model in R to analyze the relationship between temperature and ice cream sales. Applied data preprocessing, visualization, and regression analysis to predict sales trends, highlighting the impact of temperature on demand.
